@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Prabha ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* Floating hearts */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 20px;
+  animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-100vh); opacity: 0; }
+}
+
+h1 {
+  margin-top: 30px;
+  font-size: 2.4rem;
+}
+
+p {
+  margin: 15px 20px;
+  font-size: 1.1rem;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px;
+}
+
+.gallery img {
+  width: 120px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 3px solid white;
+}
+
+.question {
+  margin-top: 25px;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.buttons {
+  position: relative;
+  height: 140px;
+  margin-top: 20px;
+}
+
+button {
+  padding: 14px 26px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+.couple-container {
+  margin: 30px auto;
+  width: 220px;
+  height: 60px;
+  position: relative;
+  font-size: 40px;
+}
+
+.boy {
+  position: absolute;
+  left: 0;
+  animation: boyMove 4s infinite;
+}
+
+.girl {
+  position: absolute;
+  right: 0;
+  animation: girlMove 4s infinite;
+}
+
+.heart-mid {
+  position: absolute;
+  left: 50%;
+  top: 5px;
+  transform: translateX(-50%);
+  opacity: 0;
+  animation: heartShow 4s infinite;
+}
+
+@keyframes boyMove {
+  0% { left: 0; }
+  40% { left: 80px; }
+  100% { left: 0; }
+}
+
+@keyframes girlMove {
+  0% { right: 0; }
+  40% { right: 80px; }
+  100% { right: 0; }
+}
+
+@keyframes heartShow {
+  0% { opacity: 0; transform: scale(0.5) translateX(-50%); }
+  40% { opacity: 1; transform: scale(1.2) translateX(-50%); }
+  100% { opacity: 0; transform: scale(0.5) translateX(-50%); }
+}
+
+#yesBtn {
+  background: #ff3b6f;
+  color: white;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+#noBtn {
+  background: white;
+  color: #ff3b6f;
+  margin-top: 80px;
+}
+
+/* Popup */
+.popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.popup-content {
+  background: white;
+  color: #ff3b6f;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 300px;
+  animation: pop 0.4s ease;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.7); }
+  100% { transform: scale(1); }
+}
+
+.popup button {
+  background: #ff3b6f;
+  color: white;
+  margin-top: 15px;
+}
+
+/* Gift button */
+.gift-btn {
+  font-size: 60px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.gift-popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.gift-content {
+  background: white;
+  color: #ff3b6f;
+  padding: 25px;
+  border-radius: 20px;
+  max-width: 300px;
+}
+
+.gift-content img {
+  width: 100%;
+  border-radius: 15px;
+  margin: 15px 0;
+}
+
+/* Tricky questions */
+section {
+  padding:40px 20px;
+  background:#fff;
+  color:#ff3b6f;
+  margin-top:40px;
+  border-radius:30px 30px 0 0;
+}
+
+.q-box {
+  background:#ffe3ec;
+  padding:20px;
+  border-radius:20px;
+  margin-bottom:20px;
+}
+
+.q-box button {
+  background:#ff3b6f;
+  color:white;
+  padding:8px 16px;
+  border-radius:20px;
+}
+
+.answer {
+  display:none;
+  margin-top:10px;
+  font-weight:bold;
+}
+
+.final {
+  display:none;
+  font-size:1.8rem;
+  margin-top:30px;
+}
+</style>
+</head>
+
+<body onclick="playMusic()">
+
+<h1>Happy Valentine’s Day, Prabha ❤️</h1>
+
+<p>
+From the moment you came into my life,  
+everything felt brighter and warmer 💖  
+This little website is just for you.
+</p>
+
+<div class="gallery">
+  <img src="img1.jpg.jpeg">
+  <img src="img2.jpg.jpeg">
+  <img src="img3.jpg.jpeg">
+  <img src="img4.jpg.jpeg">
+</div>
+<!-- Cute Boy Girl Animation -->
+<div class="couple-container">
+  <span class="boy">👦</span>
+  <span class="heart-mid">❤️</span>
+  <span class="girl">👧</span>
+</div>
+
+<div class="question">
+Prabha, will you be my Valentine forever? 💕
+</div>
+
+<div class="buttons">
+  <button id="yesBtn" onclick="moveYes()">YES 💖</button>
+  <button id="noBtn" onclick="showPopup()">NO 🙈</button>
+</div>
+
+<div class="final" id="finalMsg">  
+I hate you so much, Prabha 💍✨
+</div>
+
+<!-- Popup -->
+<div class="popup" id="popup">
+  <div class="popup-content">
+    You can’t say no 😏❤️  
+    My heart already chose you.
+    <br>
+    <button onclick="accept()">Okay ❤️</button>
+  </div>
+</div>
+
+<!-- Gift Section -->
+<div style="margin:40px 0;">
+  <h2>A small gift for you 🎁</h2>
+  <button class="gift-btn" onclick="openGift()">🎁</button>
+</div>
+
+<div class="gift-popup" id="giftPopup">
+  <div class="gift-content">
+    <h3>Surprise 💖</h3>
+    <img src="gift.JPG">
+    <p>its our future 😌</p>
+    <button onclick="closeGift()">Close</button>
+  </div>
+</div>
+
+<!-- Tricky Questions -->
+<section>
+  <h2>One last thing 👀</h2>
+  <p>Answer honestly, Prabha 😏❤️</p>
+
+   <div class="q-box">
+    <p>1️⃣ Who do you love the most in this world? 💕</p>
+    <button onclick="reveal(this)">Reveal Answer</button>
+    <p class="answer">Me 😏❤️</p>
+  </div>
+
+  <div class="q-box">
+    <p>2️⃣ Who looks best when smiling? 😍</p>
+    <button onclick="reveal(this)">Reveal Answer</button>
+    <p class="answer">You, always ✨</p>
+  </div>
+
+  <div class="q-box">
+    <p>3️⃣ Who are you going to annoy for the rest of your life? 😜</p>
+    <button onclick="reveal(this)">Reveal Answer</button>
+    <p class="answer"> me 😌</p>
+  </div>
+
+  <div class="q-box">
+    <p>4️⃣ Who owns your heart forever? 💍</p>
+    <button onclick="reveal(this)">Reveal Answer</button>
+    <p class="answer">Still me 😏❤️</p>
+  </div>
+
+  <h3 style="margin-top:40px;">
+    Congratulations 🎉  
+    You passed 😄❤️
+  </h3>
+</section>
+
+<audio id="bgMusic" loop>
+  <source src="musikvbec.mp3" type="audio/mp3">
+</audio>
+
+<script>
+let musicPlayed = false;
+
+function playMusic() {
+  if (!musicPlayed) {
+    document.getElementById("bgMusic").play();
+    musicPlayed = true;
+  }
+}
+
+function moveYes() {
+  const btn = document.getElementById("yesBtn");
+  btn.style.left = Math.random() * (window.innerWidth - 100) + "px";
+  btn.style.top = Math.random() * 100 + "px";
+}
+
+function showPopup() {
+  document.getElementById("popup").style.display = "flex";
+}
+
+function accept() {
+  document.getElementById("popup").style.display = "none";
+  document.getElementById("finalMsg").style.display = "block";
+}
+
+function openGift() {
+  document.getElementById("giftPopup").style.display = "flex";
+}
+
+function closeGift() {
+  document.getElementById("giftPopup").style.display = "none";
+}
+
+function reveal(btn) {
+  btn.nextElementSibling.style.display = "block";
+  btn.style.display = "none";
+}
+
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 6000);
+}, 300);
+</script>
+
+</body>
+</html>
